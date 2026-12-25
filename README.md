@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="Northlight%20Radio%20Labs%20Mountain%20Logo-2.png" alt="Northlight Radio Labs" width="500">
+</p>
 # Northlight Radio Labs
 
 ### Engineering beyond communication barriers.
